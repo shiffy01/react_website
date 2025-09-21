@@ -1,0 +1,20 @@
+.news-headlines {
+  flex: 1; /* smaller than top story */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 300px;
+}
+
+.headline {
+  background-color: #f0f0f0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.headline:hover {
+  background-color: #e0e0e0;
+}
